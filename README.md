@@ -1,44 +1,38 @@
-# Hi, I'm Abdulmaliq Kuyoro (Bhigfhavee)
+# Abdulmaliq Kuyoro
 
-**Full-stack developer · React & TypeScript · Web applications & API integrations**
+**Junior Full-Stack Developer · React · TypeScript · Next.js · Supabase**
 
-I build responsive web experiences that connect thoughtful interface design with practical functionality. My projects span business websites, e-commerce demonstrations, serverless integrations and digital design.
+I build web applications with a focus on responsive interfaces, API integration and practical software functionality. Based in Nigeria, open to international remote junior engineering roles and freelance work.
 
-I'm based in Nigeria and open to **entry-level full-stack and frontend engineering roles, international remote opportunities, and freelance projects**.
+[Email](mailto:bhigfhavee@gmail.com) · [GitHub projects](https://github.com/bhigfhavee?tab=repositories) · [Visual design portfolio](https://bhigfhavee-portfolio.vercel.app/)
 
-[Design portfolio](https://bhigfhavee-portfolio.vercel.app/) · [Email](mailto:bhigfhavee@gmail.com) · [GitHub repositories](https://github.com/bhigfhavee?tab=repositories)
+## Featured engineering work
 
-## Technical toolkit
+### NOVARA — collaborative software platform
 
-| Area | Technologies & practices |
-| --- | --- |
-| Frontend | React, TypeScript, JavaScript, HTML5, CSS3, Tailwind CSS |
-| Backend | JavaScript serverless functions, REST API integration, JSON, environment variables |
-| Tooling & deployment | Git, GitHub, Vite, npm, Vercel |
-| UI development | Responsive layouts, reusable components, accessible interactions, form validation, browser storage |
+Next.js · React · TypeScript · Supabase · Vitest · GitHub Actions
 
-## Selected projects
+The project includes authenticated workspace functionality, an AI assistant, conversation history, provider integration, web search and document-processing features. It is collaborative development, not a claim of sole authorship or a production release.
 
-| Project | What it demonstrates | Stack |
+- [Browse actual application source on the develop branch](https://github.com/bhigfhavee/novara-platform/tree/develop)
+- [My pull requests](https://github.com/bhigfhavee/novara-platform/pulls?q=is%3Apr+author%3Abhigfhavee+is%3Amerged) — selected work: [web search integration](https://github.com/bhigfhavee/novara-platform/pull/25), [document extraction](https://github.com/bhigfhavee/novara-platform/pull/34), [conversation context budgeting](https://github.com/bhigfhavee/novara-platform/pull/43).
+- [CI](https://github.com/bhigfhavee/novara-platform/actions/runs/51750969269) · [Database tests](https://github.com/bhigfhavee/novara-platform/actions/runs/51750969218)
+
+### Additional projects
+
+| Project | Engineering focus | Links |
 | --- | --- | --- |
-| [Morrow Cafe](https://github.com/bhigfhavee/morrow-cafe) | Café website with order and booking notification endpoints; WhatsApp Cloud API integration requires external configuration. | JavaScript, Vercel Functions, REST APIs |
-| [Adequate Couture](https://github.com/bhigfhavee/Adequate-couture-) | Fashion website with collection browsing, product-detail modals, bespoke enquiry flows and component-based navigation. | React, TypeScript, Tailwind CSS, Vite |
-| [Bhigfhavee Designs](https://github.com/bhigfhavee/bhigfhavee-portfolio) | Responsive design portfolio with artwork previews, keyboard navigation and contact links. [View portfolio](https://bhigfhavee-portfolio.vercel.app/). | React, JavaScript, CSS, Vite |
-| [Mona Matthews Demo](https://github.com/bhigfhavee/Mona-matthews-demo) | Independent e-commerce frontend concept with catalogue filtering, cart state and enquiry-form validation. | HTML, CSS, JavaScript, localStorage |
-| [Whitestone Event Demo](https://github.com/bhigfhavee/whitestone-event-demo) | Independent event-venue website concept with venue discovery, gallery and booking-oriented navigation. | HTML, CSS, JavaScript |
+| Morrow Café | Serverless WhatsApp notification endpoints, input validation, mocked integration tests, responsive ordering UI | [Source](https://github.com/bhigfhavee/morrow-cafe) · [Demo](https://morrow-cafe-azure.vercel.app/) |
+| Adequate Couture | React + TypeScript, reusable components, catalogue navigation and validated enquiry flows | [Source](https://github.com/bhigfhavee/Adequate-couture-) · [Demo](https://adequate-coutures.vercel.app/) |
+| Mona Matthews | Multi-page storefront concept, client-side cart persistence, category filtering | [Source](https://github.com/bhigfhavee/Mona-matthews-demo) · [Demo](https://mona-matthews-demo.vercel.app/) |
+| Whitestone Event | Responsive event-venue concept, accessible navigation and local enquiry preview | [Source](https://github.com/bhigfhavee/whitestone-event-demo) · [Demo](https://whitestone-event-demo.vercel.app/) |
 
-These are portfolio projects and independent demonstrations, not claims of commissioned client work or production-ready commerce systems.
+Business website projects are independent portfolio demonstrations, not paid client engagements. Live demos do not imply production-ready payment, booking or inventory systems.
 
-## Currently building
+## Technical skills
 
-- Strengthening full-stack application development, API integration and database-backed workflows.
-- Exploring a connected software product ecosystem through [NOVARA](https://github.com/bhigfhavee/novara-platform), an early-stage project whose public repository currently provides an overview.
-- Improving project documentation, testing and deployment practices.
+- **Frontend:** React, Next.js, TypeScript, JavaScript, HTML, CSS, Tailwind CSS.
+- **Backend and data:** JavaScript serverless functions, REST APIs, Supabase/PostgreSQL, authentication and environment configuration.
+- **Engineering workflow:** Git, GitHub pull requests, Vercel, Vite, npm, Vitest, CI and database tests.
 
-## Let's connect
-
-I'm interested in collaborating on practical software projects, contributing to a development team, and building products that solve real problems.
-
-**Email:** [bhigfhavee@gmail.com](mailto:bhigfhavee@gmail.com)
-
-**Availability:** Remote worldwide · Freelance · Entry-level engineering opportunities
+**Open to:** Junior full-stack / frontend roles · Remote collaboration · Freelance web development.
