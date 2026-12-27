@@ -4,9 +4,20 @@
 
 I build web applications with a focus on responsive interfaces, API integration and practical software functionality. Based in Nigeria, open to international remote junior engineering roles and freelance work.
 
-[Email](mailto:bhigfhavee@gmail.com) · [GitHub projects](https://github.com/bhigfhavee?tab=repositories) · [Visual design portfolio](https://bhigfhavee-portfolio.vercel.app/)
+[Engineering portfolio](https://bhigfhavee-developer-portfolio.vercel.app/) · [Email](mailto:bhigfhavee@gmail.com) · [GitHub projects](https://github.com/bhigfhavee?tab=repositories)
 
 ## Featured engineering work
+
+### Queuecraft — full-stack issue tracker
+
+Node.js · REST APIs · Supabase Auth · PostgreSQL · GitHub Actions
+
+A portfolio learning project with a browser-local guest workspace and authenticated cloud ticket management. The API validates request data, enforces same-origin mutations, and relies on PostgreSQL row-level security for ownership isolation.
+
+- [Source](https://github.com/bhigfhavee/queuecraft) · [Live demo](https://queuecraft-demo.vercel.app/) · [Architecture](https://github.com/bhigfhavee/queuecraft/blob/main/docs/ARCHITECTURE.md)
+- [Successful CI run](https://github.com/bhigfhavee/queuecraft/actions/runs/52099278198) · 24 passing local tests, including mocked HTTP/API-level checks.
+
+This is an AI-assisted learning project, not paid client work. Authenticated hosted end-to-end testing and production release controls remain review gates.
 
 ### NOVARA — collaborative software platform
 
@@ -36,3 +47,5 @@ Business website projects are independent portfolio demonstrations, not paid cli
 - **Engineering workflow:** Git, GitHub pull requests, Vercel, Vite, npm, Vitest, CI and database tests.
 
 **Open to:** Junior full-stack / frontend roles · Remote collaboration · Freelance web development.
+
+[Visual design portfolio](https://bhigfhavee-portfolio.vercel.app/)
