@@ -1,8 +1,8 @@
-# Abdulmaliq Kuyoro
+# Bhigfhavee
 
 **Junior Full-Stack Developer · React · TypeScript · Next.js · Supabase**
 
-I build web applications with a focus on responsive interfaces, API integration and practical software functionality. Based in Nigeria, open to international remote junior engineering roles and freelance work.
+I build web applications with a focus on responsive interfaces, API integration and practical software functionality. Open to international remote junior engineering roles and freelance work.
 
 [Engineering portfolio](https://bhigfhavee-developer-portfolio.vercel.app/) · [Email](mailto:bhigfhavee@gmail.com) · [GitHub projects](https://github.com/bhigfhavee?tab=repositories)
 
