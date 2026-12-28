@@ -1,49 +1,86 @@
+<div align="center">
+  <img src="assets/bhigfhavee-banner.svg" alt="Bhigfhavee — independent web development, freelance and contracts" width="100%" />
+</div>
+
+<p align="center">
+  <a href="https://bhigfhavee-developer-portfolio.vercel.app/">Engineering portfolio</a> ·
+  <a href="https://github.com/bhigfhavee?tab=repositories">Repositories</a> ·
+  <a href="mailto:bhigfhavee@gmail.com">Project enquiries</a>
+</p>
+
 # Bhigfhavee
 
-**Junior Full-Stack Developer · React · TypeScript · Next.js · Supabase**
+Independent web developer focused on **full-stack applications, AI-enabled workflows and responsive business websites**.
 
-I build web applications with a focus on responsive interfaces, API integration and practical software functionality. Open to international remote part-time junior engineering roles and freelance projects.
+My work brings interfaces, APIs and data systems together. I build independent portfolio projects and contribute to collaborative software development, with an emphasis on clear architecture, usable interfaces and verifiable implementation.
 
-[Engineering portfolio](https://bhigfhavee-developer-portfolio.vercel.app/) · [Email](mailto:bhigfhavee@gmail.com) · [GitHub projects](https://github.com/bhigfhavee?tab=repositories)
+**Available for remote freelance projects and flexible, part-time contracts.**
 
-## Featured engineering work
-
-### Queuecraft — full-stack issue tracker
-
-Node.js · REST APIs · Supabase Auth · PostgreSQL · GitHub Actions
-
-A portfolio learning project with a browser-local guest workspace and authenticated cloud ticket management. The API validates request data, enforces same-origin mutations, and relies on PostgreSQL row-level security for ownership isolation.
-
-- [Source](https://github.com/bhigfhavee/queuecraft) · [Live demo](https://queuecraft-demo.vercel.app/) · [Architecture](https://github.com/bhigfhavee/queuecraft/blob/main/docs/ARCHITECTURE.md)
-- [Successful CI run](https://github.com/bhigfhavee/queuecraft/actions/runs/52099278198) · 24 passing local tests, including mocked HTTP/API-level checks.
-
-This is an AI-assisted learning project, not paid client work. Authenticated hosted end-to-end testing and production release controls remain review gates.
+## Selected engineering work
 
 ### NOVARA — collaborative software platform
 
-Next.js · React · TypeScript · Supabase · Vitest · GitHub Actions
+`Collaborative development` · `Next.js` · `TypeScript` · `Supabase`
 
-The project includes authenticated workspace functionality, an AI assistant, conversation history, provider integration, web search and document-processing features. It is collaborative development, not a claim of sole authorship or a production release.
+A connected software platform with authenticated workspaces and an AI assistant in development. My contribution history includes work on search integration, document processing, conversation management and preview reliability.
 
-- [Browse actual application source on the develop branch](https://github.com/bhigfhavee/novara-platform/tree/develop)
-- [My pull requests](https://github.com/bhigfhavee/novara-platform/pulls?q=is%3Apr+author%3Abhigfhavee+is%3Amerged) — selected work: [web search integration](https://github.com/bhigfhavee/novara-platform/pull/25), [document extraction](https://github.com/bhigfhavee/novara-platform/pull/34), [conversation context budgeting](https://github.com/bhigfhavee/novara-platform/pull/43).
-- [CI](https://github.com/bhigfhavee/novara-platform/actions/runs/51750969269) · [Database tests](https://github.com/bhigfhavee/novara-platform/actions/runs/51750969218)
+| Selected contribution | Evidence |
+| :--- | :--- |
+| Bounded web search integration | [Merged PR #25](https://github.com/bhigfhavee/novara-platform/pull/25) |
+| PDF and DOCX extraction | [Merged PR #34](https://github.com/bhigfhavee/novara-platform/pull/34) |
+| Conversation context budgeting | [Merged PR #43](https://github.com/bhigfhavee/novara-platform/pull/43) |
+| Timeout recovery and preview onboarding | [Merged PR #46](https://github.com/bhigfhavee/novara-platform/pull/46) |
 
-### Additional projects
+[Development source](https://github.com/bhigfhavee/novara-platform/tree/develop) · [Contribution history](https://github.com/bhigfhavee/novara-platform/pulls?q=is%3Apr+author%3Abhigfhavee+is%3Amerged) · [CI](https://github.com/bhigfhavee/novara-platform/actions)
 
-| Project | Engineering focus | Links |
-| --- | --- | --- |
-| Morrow Café | Serverless WhatsApp notification endpoints, input validation, mocked integration tests, responsive ordering UI | [Source](https://github.com/bhigfhavee/morrow-cafe) · [Demo](https://morrow-cafe-azure.vercel.app/) |
-| Adequate Couture | React + TypeScript, reusable components, catalogue navigation and validated enquiry flows | [Source](https://github.com/bhigfhavee/Adequate-couture-) · [Demo](https://adequate-coutures.vercel.app/) |
-| Mona Matthews | Multi-page storefront concept, client-side cart persistence, category filtering | [Source](https://github.com/bhigfhavee/Mona-matthews-demo) · [Demo](https://mona-matthews-demo.vercel.app/) |
-| Whitestone Event | Responsive event-venue concept, accessible navigation and local enquiry preview | [Source](https://github.com/bhigfhavee/whitestone-event-demo) · [Demo](https://whitestone-event-demo.vercel.app/) |
+*Team project; merged development work does not imply a production release or sole authorship.*
 
-Business website projects are independent portfolio demonstrations, not paid client engagements. Live demos do not imply production-ready payment, booking or inventory systems.
+### Queuecraft — full-stack issue tracker
 
-## Technical skills
+`Portfolio engineering project` · `Node.js` · `REST` · `PostgreSQL`
 
-- **Frontend:** React, Next.js, TypeScript, JavaScript, HTML, CSS, Tailwind CSS.
-- **Backend and data:** JavaScript serverless functions, REST APIs, Supabase/PostgreSQL, authentication and environment configuration.
-- **Engineering workflow:** Git, GitHub pull requests, Vercel, Vite, npm, Vitest, CI and database tests.
+A browser-local guest workspace and authenticated cloud ticket manager. Its source demonstrates same-origin mutation checks, input validation, secure session handling and ownership isolation through row-level security.
 
-**Open to:** Remote part-time junior full-stack / frontend roles · Flexible contracts · Freelance web development.
+- **24 passing automated tests** in the published CI run, including mocked HTTP/API checks.
+- Documented architecture and API contracts.
+- Guest mode works without credentials; hosted authenticated end-to-end testing remains a release gate.
+
+[Source](https://github.com/bhigfhavee/queuecraft) · [Live demo](https://queuecraft-demo.vercel.app/) · [Architecture](https://github.com/bhigfhavee/queuecraft/blob/main/docs/ARCHITECTURE.md) · [CI evidence](https://github.com/bhigfhavee/queuecraft/actions/runs/52099278198)
+
+## Other projects
+
+| Project | Focus | Explore |
+| :--- | :--- | :--- |
+| **Morrow Café** | Serverless notification APIs, input validation and responsive ordering UI | [Code](https://github.com/bhigfhavee/morrow-cafe) · [Demo](https://morrow-cafe-azure.vercel.app/) |
+| **Adequate Couture** | React/TypeScript components, catalogue navigation and enquiry forms | [Code](https://github.com/bhigfhavee/Adequate-couture-) · [Demo](https://adequate-coutures.vercel.app/) |
+| **Mona Matthews** | Storefront concept, category filtering and client-side cart persistence | [Code](https://github.com/bhigfhavee/Mona-matthews-demo) · [Demo](https://mona-matthews-demo.vercel.app/) |
+| **Whitestone Event** | Responsive venue website, accessible navigation and local enquiry preview | [Code](https://github.com/bhigfhavee/whitestone-event-demo) · [Demo](https://whitestone-event-demo.vercel.app/) |
+
+These website concepts are independent demonstrations, not paid client engagements or verified production commerce systems.
+
+## Technical areas
+
+| Area | Technologies and practices |
+| :--- | :--- |
+| **Frontend** | React · Next.js · TypeScript · JavaScript · HTML · CSS · Tailwind CSS |
+| **Backend & data** | Node.js · REST APIs · Supabase Auth · PostgreSQL · row-level security |
+| **Engineering workflow** | Git · GitHub pull requests · Vercel · Vite · Vitest · Node test runner · CI |
+
+## Engineering approach
+
+- **Build for a purpose.** Start with the workflow and the people using it.
+- **Keep trust boundaries visible.** Treat authentication, input validation and data ownership as part of the design.
+- **Show the evidence.** Link implementation, documentation and tests; distinguish a demo from a release.
+- **Learn through iteration.** Improve working software through review, debugging and testing.
+
+Some projects were AI-assisted learning builds. Repository histories, tests and project documentation are provided so that implementation scope and collaboration can be assessed directly.
+
+## Work with me
+
+For freelance web applications, frontend development, API integration or focused improvements to an existing project, reach out through my public project email.
+
+[Engineering portfolio](https://bhigfhavee-developer-portfolio.vercel.app/) · [Project enquiries](mailto:bhigfhavee@gmail.com)
+
+---
+
+<p align="center"><sub>Build useful software. Keep the proof visible.</sub></p>
