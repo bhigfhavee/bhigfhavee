@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-labelledby="title desc">
-<title id="title">Bhigfhavee — Independent web developer</title>
+<title id="title">Bhigfhavee — Independent product builder</title>
 <desc id="desc">Dark navy and mint banner with a B monogram and an abstract application architecture motif.</desc>
 <defs>
   <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#101B29"/><stop offset="1" stop-color="#182B36"/></linearGradient>
@@ -11,11 +11,11 @@
 <g transform="translate(50 53)">
   <rect width="74" height="74" rx="17" fill="#83E6BA"/>
   <path fill="#101B29" fill-rule="evenodd" d="M18 13h21c11 0 17 6 17 14 0 5-3 9-8 11 7 2 10 7 10 13 0 9-7 15-18 15H18zm10 9v12h10c5 0 8-2 8-6 0-4-3-6-8-6zm0 21v14h11c6 0 9-3 9-7s-3-7-9-7z"/>
-  <text x="94" y="22" fill="#83E6BA" font-family="monospace" font-size="15" letter-spacing="3">INDEPENDENT WEB DEVELOPMENT</text>
+  <text x="94" y="22" fill="#83E6BA" font-family="monospace" font-size="15" letter-spacing="3">INDEPENDENT PRODUCT BUILDER</text>
   <text x="93" y="70" fill="#F5FAF8" font-family="sans-serif" font-size="55" font-weight="700" letter-spacing="-2">Bhigfhavee</text>
   <path d="M0 102h650" stroke="#42675D" stroke-width="1"/>
-  <text x="0" y="143" fill="#E0ECE6" font-family="sans-serif" font-size="25" font-weight="500">Interfaces. Applications. Connected systems.</text>
-  <text x="0" y="180" fill="#9FB9AF" font-family="sans-serif" font-size="19">Freelance &amp; contract development</text>
+  <text x="0" y="143" fill="#E0ECE6" font-family="sans-serif" font-size="25" font-weight="500">Software products. Full-stack applications.</text>
+  <text x="0" y="180" fill="#9FB9AF" font-family="sans-serif" font-size="19">Creator of NOVARA  ·  Freelance &amp; contracts</text>
 </g>
 <g transform="translate(791 45)" stroke-width="2" fill="none">
   <path d="M10 50h125m0 0v63m0 0h100m-100 0v71m0 0H68" stroke="#83E6BA" opacity=".65" stroke-dasharray="5 6"/>
