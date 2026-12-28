@@ -2,7 +2,7 @@
 
 **Junior Full-Stack Developer · React · TypeScript · Next.js · Supabase**
 
-I build web applications with a focus on responsive interfaces, API integration and practical software functionality. Open to international remote junior engineering roles and freelance work.
+I build web applications with a focus on responsive interfaces, API integration and practical software functionality. Open to international remote part-time junior engineering roles and freelance projects.
 
 [Engineering portfolio](https://bhigfhavee-developer-portfolio.vercel.app/) · [Email](mailto:bhigfhavee@gmail.com) · [GitHub projects](https://github.com/bhigfhavee?tab=repositories)
 
@@ -46,6 +46,4 @@ Business website projects are independent portfolio demonstrations, not paid cli
 - **Backend and data:** JavaScript serverless functions, REST APIs, Supabase/PostgreSQL, authentication and environment configuration.
 - **Engineering workflow:** Git, GitHub pull requests, Vercel, Vite, npm, Vitest, CI and database tests.
 
-**Open to:** Junior full-stack / frontend roles · Remote collaboration · Freelance web development.
-
-[Visual design portfolio](https://bhigfhavee-portfolio.vercel.app/)
+**Open to:** Remote part-time junior full-stack / frontend roles · Flexible contracts · Freelance web development.
