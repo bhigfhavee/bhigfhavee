@@ -3,94 +3,78 @@
 </div>
 
 <p align="center">
-  <a href="https://bhigfhavee-developer-portfolio.vercel.app/">Portfolio</a> ·
-  <a href="https://github.com/bhigfhavee/novara-platform/tree/develop">NOVARA</a> ·
-  <a href="https://github.com/bhigfhavee?tab=repositories">Repositories</a> ·
-  <a href="mailto:bhigfhavee@gmail.com">Contact</a>
+<a href="https://bhigfhavee-developer-portfolio.vercel.app/">Engineering portfolio</a> · <a href="https://github.com/bhigfhavee/novara-platform/tree/develop">NOVARA</a> · <a href="https://github.com/bhigfhavee?tab=repositories">Repositories</a>
 </p>
 
 # Bhigfhavee
 
-**Independent product builder and full-stack web developer. Creator and owner of NOVARA.**
+Independent product builder and full-stack developer. I create web applications, AI integrations and business websites, with an emphasis on clear product direction, reliable interfaces, documented decisions and verifiable engineering progress.
 
-I develop software products, AI-enabled web applications and business websites. My focus is connecting usable interfaces to reliable application logic, APIs and data systems — from the initial product idea through development, testing and deployment.
+## Current focus
 
-## NOVARA — my flagship product
+| Project | Direction | Stage |
+| :--- | :--- | :--- |
+| **[NOVARA](https://github.com/bhigfhavee/novara-platform/tree/develop)** | My software platform connecting a shared Hub with dedicated products, beginning with Noxaya | Development preview |
+| **[Queuecraft](https://github.com/bhigfhavee/queuecraft)** | Issue tracking with a browser-local guest workspace and authenticated cloud storage | Working guest demo; private hosted integration testing pending |
+| **[Morrow Café](https://github.com/bhigfhavee/morrow-cafe)** | Responsive business website concept with order and booking workflows | Portfolio demo, not a commercial service |
 
-NOVARA is my independent software product initiative: a unified platform intended to connect shared application capabilities with dedicated products. I invited [JAYJAYTGG (@JJTGG)](https://github.com/JJTGG) to provide technical assistance and contribute to its development.
+## Project showcase
 
-<div align="center">
-  <img src="assets/novara-product-direction.svg" alt="NOVARA product direction: Hub provides a shared identity, settings and workspace foundation; Intelligent is the intended AI product, with conversation, search and document workflows." width="100%" />
-</div>
+Actual interfaces captured December 29, 2026. These screenshots show their observed state, not production-readiness or feature-completeness claims. Account information and conversation history are excluded.
 
-**Development preview** · Next.js · React · TypeScript · Supabase · PostgreSQL · Vitest
+| NOVARA Hub | Noxaya by NOVARA |
+| :---: | :---: |
+| [![Development application directory; planned products marked coming soon](assets/novara-hub.jpg)](https://github.com/bhigfhavee/novara-platform/tree/develop) | [![Development assistant landing screen, cropped to exclude recent conversations](assets/novara-noxaya.jpg)](https://github.com/bhigfhavee/novara-platform/tree/develop) |
+| Development application directory; planned capabilities are labeled coming soon. | Development assistant landing screen; cropped for privacy. |
+| **Queuecraft** | **Morrow Café** |
+| [![Live guest issue tracker displaying sample tickets](assets/queuecraft-demo.jpg)](https://queuecraft-demo.vercel.app/) | [![Café concept homepage](assets/morrow-cafe.jpg)](https://github.com/bhigfhavee/morrow-cafe) |
+| Browser-local guest demo; sample data. | Fictional business website concept, not a real café or client claim. |
 
-- **Hub:** account flows, authenticated routes, workspace and project management, and settings.
-- **Intelligent / Noxaya:** assistant conversations, bounded web-search integration and document extraction under development controls.
-- **Engineering:** authorization boundaries, usage controls, database tests, review-based integration and application CI.
+## NOVARA — flagship product
 
-**Selected implementation evidence**
+I created and own NOVARA. I invited [JAYJAYTGG (@JJTGG)](https://github.com/JJTGG) to provide technical assistance and contribute to development.
 
-| Work | Verified development merge |
+- **Hub:** account flows, authenticated routes, persisted workspaces and settings.
+- **Noxaya:** development assistant with conversation UI, bounded web-search integration and document extraction.
+- **Engineering:** authorization boundaries, usage controls, database tests, reviewed changes and application CI.
+
+Selected implementation evidence:
+
+| Work | Reviewed development merge |
 | :--- | :--- |
-| Web search integration | [PR #25](https://github.com/bhigfhavee/novara-platform/pull/25) |
-| PDF and DOCX extraction | [PR #34](https://github.com/bhigfhavee/novara-platform/pull/34) |
-| Conversation context budget | [PR #43](https://github.com/bhigfhavee/novara-platform/pull/43) |
-| Responsive navigation and recovery | [PR #45](https://github.com/bhigfhavee/novara-platform/pull/45) |
-| Timeout recovery and preview onboarding | [PR #46](https://github.com/bhigfhavee/novara-platform/pull/46) |
+| Web search integration | [#25](https://github.com/bhigfhavee/novara-platform/pull/25) |
+| PDF and DOCX extraction | [#34](https://github.com/bhigfhavee/novara-platform/pull/34) |
+| Conversation context budget | [#43](https://github.com/bhigfhavee/novara-platform/pull/43) |
+| Responsive navigation and recovery | [#45](https://github.com/bhigfhavee/novara-platform/pull/45) |
+| Timeout recovery and preview onboarding | [#46](https://github.com/bhigfhavee/novara-platform/pull/46) |
 
-[Development source](https://github.com/bhigfhavee/novara-platform/tree/develop) · [Architecture](https://github.com/bhigfhavee/novara-platform/blob/develop/docs/architecture/overview.md) · [My merged PRs](https://github.com/bhigfhavee/novara-platform/pulls?q=is%3Apr+author%3Abhigfhavee+is%3Amerged)
+[Development source](https://github.com/bhigfhavee/novara-platform/tree/develop) · [Architecture](https://github.com/bhigfhavee/novara-platform/blob/develop/docs/architecture/overview.md) · [My merged PRs](https://github.com/bhigfhavee/novara-platform/pulls?q=is%3Apr+author%3Abhigfhavee+is%3Amerged) · [Application CI](https://github.com/bhigfhavee/novara-platform/actions/runs/52291227711) · [Database tests](https://github.com/bhigfhavee/novara-platform/actions/runs/52291227904)
 
-[Application CI — passed](https://github.com/bhigfhavee/novara-platform/actions/runs/52291227711) · [Database tests — passed](https://github.com/bhigfhavee/novara-platform/actions/runs/52291227904) for the Dec 28, 2026 development merge.
+Both linked CI runs passed for the December 28 development merge. NOVARA is not a production launch; reliability, operational approvals and commercial readiness remain distinct release gates.
 
-NOVARA remains my owned project, with contributor assistance. The development branch is not a production launch; hosted end-to-end behavior and commercial readiness require separate verification.
+## Selected engineering and business builds
 
-## Selected independent builds
-
-### [Queuecraft](https://github.com/bhigfhavee/queuecraft) — issue tracker
-
-**Working portfolio demo** · Node.js · REST APIs · Supabase · PostgreSQL
-
-An issue-management application with a browser-local guest workspace and authenticated cloud ticket CRUD. The project demonstrates input validation, same-origin mutation checks, session handling and database ownership isolation.
-
-- **24 passing automated tests** in the [published CI run](https://github.com/bhigfhavee/queuecraft/actions/runs/52099278198), including mocked HTTP/API checks.
-- Next steps are tracked in [open issues](https://github.com/bhigfhavee/queuecraft/issues), including hosted authenticated end-to-end validation and rate limiting.
-
-[Open demo](https://queuecraft-demo.vercel.app/) · [Architecture](https://github.com/bhigfhavee/queuecraft/blob/main/docs/ARCHITECTURE.md) · [API reference](https://github.com/bhigfhavee/queuecraft/blob/main/docs/API.md)
-
-### Business website concepts
-
-- **[Morrow Café](https://github.com/bhigfhavee/morrow-cafe)** — responsive ordering UI, validated serverless notification endpoints and provider-mocked tests. [Demo](https://morrow-cafe-azure.vercel.app/)
-- **[Adequate Couture](https://github.com/bhigfhavee/Adequate-couture-)** — React/TypeScript components, collection navigation and enquiry validation. [Demo](https://adequate-coutures.vercel.app/)
+- **[Queuecraft](https://github.com/bhigfhavee/queuecraft)** — Node.js REST APIs, Supabase Auth, PostgreSQL ownership isolation, input validation and same-origin mutation checks. [Guest demo](https://queuecraft-demo.vercel.app/) · [24 passing automated tests](https://github.com/bhigfhavee/queuecraft/actions/runs/52099278198) · [Architecture](https://github.com/bhigfhavee/queuecraft/blob/main/docs/ARCHITECTURE.md) · [API reference](https://github.com/bhigfhavee/queuecraft/blob/main/docs/API.md). Hosted authenticated CRUD and rate-limiting work remain tracked in [issues](https://github.com/bhigfhavee/queuecraft/issues).
+- **[Morrow Café](https://github.com/bhigfhavee/morrow-cafe)** — responsive menu, booking and order tickets, and a provider-mocked serverless notification integration.
+- **[Adequate Couture](https://github.com/bhigfhavee/Adequate-couture-)** — React/TypeScript components, collection browsing and enquiry validation. [Demo](https://adequate-coutures.vercel.app/)
 - **[Mona Matthews](https://github.com/bhigfhavee/Mona-matthews-demo)** — storefront navigation, filtering and client-side cart persistence. [Demo](https://mona-matthews-demo.vercel.app/)
 - **[Whitestone Event](https://github.com/bhigfhavee/whitestone-event-demo)** — responsive venue concept, accessible navigation and local enquiry preview. [Demo](https://whitestone-event-demo.vercel.app/)
 
-These concepts demonstrate implementation, not paid client engagements or production commerce systems.
+Business concepts are independent implementation examples, not claims of paid client work or production commerce.
 
-## Technical focus
+## Engineering focus
 
 | Discipline | Tools and practices |
 | :--- | :--- |
-| Application development | JavaScript · TypeScript · React · Next.js · HTML · CSS |
-| Backend & data | Node.js · REST APIs · Supabase Auth · PostgreSQL · row-level security |
-| Design & delivery | Tailwind CSS · responsive interfaces · Vite · Vercel |
-| Quality & collaboration | Git · GitHub pull requests · Vitest · Node test runner · CI |
+| Application development | JavaScript, TypeScript, React, Next.js, HTML, CSS |
+| Backend & data | Node.js, REST APIs, Supabase Auth, PostgreSQL, row-level security |
+| Delivery | Tailwind CSS, responsive interfaces, Vite, Vercel |
+| Quality | Git, review-based pull requests, Vitest, Node test runner, CI |
 
-## How I approach development
+I define product boundaries, verify changes with tests and source evidence, and distinguish implemented functionality from planned capabilities. I use AI-assisted development tools and contributor assistance where appropriate.
 
-- **Own the product direction.** Define the problem, scope and intended outcome before implementing features.
-- **Build with boundaries.** Keep authentication, authorization, data ownership and external integrations explicit.
-- **Make progress verifiable.** Use source, changelogs, tests and reviewed changes rather than invented metrics.
-- **Release deliberately.** Distinguish working demos, development previews and production systems.
+## Work with me
 
-I use AI-assisted development tools and contributor assistance where appropriate. Linked code and history show the implementation record; neither implies that every line was written independently.
+Available for **remote freelance projects and flexible part-time contracts** involving web applications, AI integration, business websites and focused software improvements.
 
-## Let's work together
-
-Available for **remote freelance projects and flexible part-time contracts**: full-stack web applications, AI integrations, business websites and focused improvements to existing software.
-
-[Engineering portfolio](https://bhigfhavee-developer-portfolio.vercel.app/) · [Project enquiries](mailto:bhigfhavee@gmail.com)
-
----
-
-<p align="center"><sub>Own the direction. Build with purpose. Verify the result.</sub></p>
+[Engineering portfolio](https://bhigfhavee-developer-portfolio.vercel.app/)
