@@ -15,7 +15,7 @@ Independent product builder and full-stack developer. I create web applications,
 | Project | Direction | Stage |
 | :--- | :--- | :--- |
 | **[NOVARA](https://github.com/bhigfhavee/novara-platform/tree/develop)** | My software platform connecting a shared Hub with dedicated products, beginning with Noxaya | Development preview |
-| **[Queuecraft](https://github.com/bhigfhavee/queuecraft)** | Issue tracking with a browser-local guest workspace and authenticated cloud storage | Working guest demo; private hosted integration testing pending |
+| **[Queuecraft](https://github.com/bhigfhavee/queuecraft)** | Issue tracking with a browser-local guest workspace and authenticated cloud storage | Working guest demo; isolated Auth / REST / Redis tests passed on draft branch |
 | **[Morrow Café](https://github.com/bhigfhavee/morrow-cafe)** | Responsive business website concept with order and booking workflows | Portfolio demo, not a commercial service |
 
 ## Project showcase
@@ -47,15 +47,16 @@ Selected implementation evidence:
 | Conversation context budget | [#43](https://github.com/bhigfhavee/novara-platform/pull/43) |
 | Responsive navigation and recovery | [#45](https://github.com/bhigfhavee/novara-platform/pull/45) |
 | Timeout recovery and preview onboarding | [#46](https://github.com/bhigfhavee/novara-platform/pull/46) |
+| Source provenance and mobile math overflow | [#53](https://github.com/bhigfhavee/novara-platform/pull/53) |
 
-[Development source](https://github.com/bhigfhavee/novara-platform/tree/develop) · [Architecture](https://github.com/bhigfhavee/novara-platform/blob/develop/docs/architecture/overview.md) · [My merged PRs](https://github.com/bhigfhavee/novara-platform/pulls?q=is%3Apr+author%3Abhigfhavee+is%3Amerged) · [Application CI](https://github.com/bhigfhavee/novara-platform/actions/runs/52291227711) · [Database tests](https://github.com/bhigfhavee/novara-platform/actions/runs/52291227904)
+[Development source](https://github.com/bhigfhavee/novara-platform/tree/develop) · [Architecture](https://github.com/bhigfhavee/novara-platform/blob/develop/docs/architecture/overview.md) · [My merged PRs](https://github.com/bhigfhavee/novara-platform/pulls?q=is%3Apr+author%3Abhigfhavee+is%3Amerged) · [Application CI](https://github.com/bhigfhavee/novara-platform/actions/runs/52940470716) · [Database tests](https://github.com/bhigfhavee/novara-platform/actions/runs/52940470702)
 
-Both linked CI runs passed for the December 28 development merge. NOVARA is not a production launch; reliability, operational approvals and commercial readiness remain distinct release gates.
+The linked application and isolated database CI runs passed on December 31, 2026, for development revision `2cf481c3` (236 application tests across 40 files). NOVARA is not a production launch; reliability, operational approvals and commercial readiness remain distinct release gates.
 
 ## Selected engineering and business builds
 
-- **[Queuecraft](https://github.com/bhigfhavee/queuecraft)** — Node.js REST APIs, Supabase Auth, PostgreSQL ownership isolation, input validation and same-origin mutation checks. [Guest demo](https://queuecraft-demo.vercel.app/) · [24 passing automated tests](https://github.com/bhigfhavee/queuecraft/actions/runs/52099278198) · [Architecture](https://github.com/bhigfhavee/queuecraft/blob/main/docs/ARCHITECTURE.md) · [API reference](https://github.com/bhigfhavee/queuecraft/blob/main/docs/API.md). Hosted authenticated CRUD and rate-limiting work remain tracked in [issues](https://github.com/bhigfhavee/queuecraft/issues).
-- **[Morrow Café](https://github.com/bhigfhavee/morrow-cafe)** — responsive menu, booking and order tickets, and a provider-mocked serverless notification integration.
+- **[Queuecraft](https://github.com/bhigfhavee/queuecraft)** — Node.js REST APIs, Supabase Auth, PostgreSQL ownership isolation, input validation and same-origin mutation checks. [Guest demo](https://queuecraft-demo.vercel.app/) · [Architecture](https://github.com/bhigfhavee/queuecraft/blob/main/docs/ARCHITECTURE.md) · [API reference](https://github.com/bhigfhavee/queuecraft/blob/main/docs/API.md). [Security draft #3](https://github.com/bhigfhavee/queuecraft/pull/3) adds distributed rate limiting, session recovery and real disposable Auth/REST/Redis integration tests. [Application CI: 41 passed, 1 skipped](https://github.com/bhigfhavee/queuecraft/actions/runs/52498811817); [isolated full-stack and RLS CI: passed](https://github.com/bhigfhavee/queuecraft/actions/runs/52498821079). Hosted private authentication, isolated configuration and release review remain pending; these changes are not deployed.
+- **[Morrow Café](https://github.com/bhigfhavee/morrow-cafe)** — responsive menu, booking and order tickets, and a provider-mocked serverless notification integration. [Security draft #1](https://github.com/bhigfhavee/morrow-cafe/pull/1) adds shared abuse budgets; [12 tests passed](https://github.com/bhigfhavee/morrow-cafe/actions/runs/52487399584) using disposable Redis and mocked messaging. No real messages were sent; draft is not deployed.
 - **[Adequate Couture](https://github.com/bhigfhavee/Adequate-couture-)** — React/TypeScript components, collection browsing and enquiry validation. [Demo](https://adequate-coutures.vercel.app/)
 - **[Mona Matthews](https://github.com/bhigfhavee/Mona-matthews-demo)** — storefront navigation, filtering and client-side cart persistence. [Demo](https://mona-matthews-demo.vercel.app/)
 - **[Whitestone Event](https://github.com/bhigfhavee/whitestone-event-demo)** — responsive venue concept, accessible navigation and local enquiry preview. [Demo](https://whitestone-event-demo.vercel.app/)
@@ -71,7 +72,7 @@ Business concepts are independent implementation examples, not claims of paid cl
 | Delivery | Tailwind CSS, responsive interfaces, Vite, Vercel |
 | Quality | Git, review-based pull requests, Vitest, Node test runner, CI |
 
-I define product boundaries, verify changes with tests and source evidence, and distinguish implemented functionality from planned capabilities. I use AI-assisted development tools and contributor assistance where appropriate.
+I define product boundaries, verify changes with tests and source evidence, and distinguish implemented functionality from planned capabilities. A separate private systems experiment explores local durable queues, worker leases, crash recovery and consistent backups; I do not claim production scale or public availability. I use AI-assisted development tools and contributor assistance where appropriate.
 
 ## Work with me
 
